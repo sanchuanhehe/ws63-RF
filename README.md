@@ -330,7 +330,8 @@ void init_ble(void) {
 
 ## License
 
-The public API headers and porting stubs in this repository are provided as
-interface definitions. The `.a` library files are proprietary HiSilicon
-binaries extracted from the WS63 SDK. Consult the original SDK license
-(see `../fbb_ws63/LICENSE`) for usage terms.
+The public API headers, porting stubs, and vendor archives were extracted from
+the WS63 SDK. That SDK's root license explicitly covers `src/protocol` under
+Apache License 2.0; the unmodified license is preserved as `LICENSE.vendor`.
+Archive origin and SHA-256 values are recorded in `ORIGIN.md` so release tooling
+can fail closed if a payload changes.
